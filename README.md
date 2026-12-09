@@ -1,6 +1,6 @@
-# letasave.co.uk
+# letasafe.co.uk
 
-Kod źródłowy sklepu internetowego letasave.co.uk poprawiony przez AI. Ta wersja nie była dotąd używana ani testowana.
+Kod źródłowy sklepu internetowego letasafe.co.uk poprawiony przez AI. Ta wersja nie była dotąd używana ani testowana.
 
 Projekt jest napisany w PHP i zawiera katalog produktów, obsługę zamówień i płatności oraz panel administracyjny w katalogu `admin_new_new/`.
 
