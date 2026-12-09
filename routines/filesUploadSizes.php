@@ -1,0 +1,186 @@
+<?php
+
+$templates=
+[
+ "COLOUR"=>
+ [
+  "dependant"=>
+  [
+   "TXTCOLOUR",
+   "FONT",
+  ],
+  "rule"=>
+  [
+   "parentSelected"=>"ANYOPTION",
+   "prompt"=>"TOGETHER",//followed,
+  ]
+ ]
+];
+
+$fileUploadSetting=
+[
+	"articles"=>
+		[
+			"fileNamePrefix"=>"art",
+			"folder"=>"articles/",	
+			"subfolders"=>[
+				"normal"=>["path"=>"articles/normal/","maxSizeImagepx"=>650,"maxSizeImageRatio"=>"",],		
+				"thumbnails"=>["path"=>"articles/thumbnails/","maxSizeImagepx"=>250,"maxSizeImageRatio"=>"SQUARE",],
+			],
+		],
+	"articlessections"=>
+		[
+			"fileNamePrefix"=>"artsec",
+			"folder"=>"articlessections/",	
+			"subfolders"=>[
+				"normal"=>["path"=>"articlessections/normal/","maxSizeImagepx"=>650,"maxSizeImageRatio"=>"",],		
+				"thumbnails"=>["path"=>"articlessections/thumbnails/","maxSizeImagepx"=>250,"maxSizeImageRatio"=>"SQUARE",],
+			],
+		],
+	"faq"=>
+		[
+			"fileNamePrefix"=>"faq",
+			"folder"=>"faq/",
+			"subfolders"=>[				
+				"normal"=>["path"=>"faq/","maxSizeImagepx"=>70,"maxSizeImageRatio"=>"SQUARE",],		
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		],
+	"faqsections"=>
+		[
+			"fileNamePrefix"=>"faqsec",
+			"folder"=>"faqsections/",
+			"subfolders"=>[
+				"normal"=>["path"=>"faqsections/","maxSizeImagepx"=>70,"maxSizeImageRatio"=>"SQUARE",],
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		],
+	"pdfdocs"=>
+		[
+			"fileNamePrefix"=>"pdf",
+			"folder"=>"pdfdocs/",
+			"subfolders"=>[
+				"normal"=>["path"=>"pdfdocs/","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],		
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		],		
+	"products"=>
+		[
+			"fileNamePrefix"=>"p",
+			"folder"=>"products/",
+			"subfolders"=>[
+				"normal"=>["path"=>"products/normal/","maxSizeImagepx"=>650,"maxSizeImageRatio"=>"SQUARE",],		
+				"thumbnails"=>["path"=>"products/thumbnails/","maxSizeImagepx"=>250,"maxSizeImageRatio"=>"SQUARE",],
+			],
+		],
+	"productsFixingKits"=>
+		[
+			"fileNamePrefix"=>"fk",
+			"folder"=>"fixingkits/",
+			"subfolders"=>[
+				"normal"=>["path"=>"fixingkits/","maxSizeImagepx"=>650,"maxSizeImageRatio"=>"",],		
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		],
+	"productsLettering"=>
+		[
+			"fileNamePrefix"=>"lt",
+			"folder"=>"lettering/",
+			"subfolders"=>[
+				"normal"=>["path"=>"lettering/","maxSizeImagepx"=>650,"maxSizeImageRatio"=>"",],		
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		],
+	"productsMisc"=>
+		[
+			"fileNamePrefix"=>"opt",
+			"folder"=>"misc/",
+			"subfolders"=>[
+				"normal"=>["path"=>"misc/","maxSizeImagepx"=>650,"maxSizeImageRatio"=>"",],		
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		],
+	"productsGallery"=>
+		[
+			"fileNamePrefix"=>"gall",
+			"folder"=>"gallery/",
+			"subfolders"=>[
+				"normal"=>["path"=>"gallery/","maxSizeImagepx"=>650,"maxSizeImageRatio"=>"",],		
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		],
+	"sections"=>
+		[
+			"fileNamePrefix"=>"sec",
+			"folder"=>"sections/",				
+			"subfolders"=>[
+				"normal"=>["path"=>"sections/normal/","maxSizeImagepx"=>650,"maxSizeImageRatio"=>"",],
+				"thumbnails"=>["path"=>"sections/thumbnails/","maxSizeImagepx"=>250,"maxSizeImageRatio"=>"SQUARE",],
+			],
+		],
+	"box"=>
+		[
+			"fileNamePrefix"=>"bx",
+			"folder"=>"box/",				
+			"subfolders"=>[
+				"normal"=>["path"=>"box/","maxSizeImagepx"=>420,"maxSizeImageRatio"=>"",],//420x250
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		], 
+	"editor"=>
+		[
+			"fileNamePrefix"=>"e",
+			"folder"=>"articlesContentEditor/",
+			"subfolders"=>[
+				"normal"=>["path"=>"articlesContentEditor/","maxSizeImagepx"=>480,"maxSizeImageRatio"=>"",],		
+				"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			],
+		],
+	"xf"=>
+		[
+			"fileNamePrefix"=>"dXF",
+			"folder"=>"extrafields/",
+			"subfolders"=>[
+				"normal"=>["path"=>"productsXFields/","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+				"thumbnails"=>["path"=>"","maxSizeThumbnailpx"=>"","maxSizeImagepx"=>"",],
+			],				
+		],
+	"pxf"=>
+		[
+			"fileNamePrefix"=>"pXF",
+			"folder"=>"extrafields/",
+			"subfolders"=>[
+				"normal"=>["path"=>"productsXFields/user","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+				"thumbnails"=>["path"=>"","maxSizeThumbnailpx"=>"","maxSizeImagepx"=>"",],
+			],				
+		],
+];
+
+$sql="SELECT id_sec,selector_efg,imageMaxSize,imageResizeRatio,efield FROM extrafield_groups order by id_sec";
+$result = mysqli_query($pDB,$sql);
+if(mysqli_num_rows($result)>0){
+	while ($row = mysqli_fetch_assoc($result))
+	{
+		if($row["efield"]=="Y")
+		{
+			$fileUploadSetting["xf".$row["selector_efg"]] = ["fileNamePrefix"=>"dXF","folder"=>"extrafields/",
+				"subfolders"=>[
+					"normal"=>["path"=>"productsXFields/","maxSizeImagepx"=>$row["imageMaxSize"],"maxSizeImageRatio"=>$row["imageResizeRatio"],],		
+					"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			]];
+			$fileUploadSetting["pxf".$row["selector_efg"]] = ["fileNamePrefix"=>"pXF","folder"=>"extrafields/",
+				"subfolders"=>[
+					"normal"=>["path"=>"productsXFields/user/","maxSizeImagepx"=>$row["imageMaxSize"],"maxSizeImageRatio"=>$row["imageResizeRatio"],],		
+					"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			]];			
+		}
+		else
+		{
+			$fileUploadSetting["xf".$row["selector_efg"]] = ["fileNamePrefix"=>"xh","folder"=>"producthighlights/",
+				"subfolders"=>[
+					"normal"=>["path"=>"productsHighlights/","maxSizeImagepx"=>$row["imageMaxSize"],"maxSizeImageRatio"=>$row["imageResizeRatio"],],		
+					"thumbnails"=>["path"=>"","maxSizeImagepx"=>"","maxSizeImageRatio"=>"",],
+			]];
+		}		
+	}
+}

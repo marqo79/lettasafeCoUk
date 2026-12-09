@@ -1,0 +1,17 @@
+:root{
+    --blueK:#1569be;
+    --greyK:#666666;
+    --shaddowK :#dad8d8;
+    --backgroundCol :#eeecec;
+    --white:#fff;
+    --cntrRed:#ce4242;
+    --tbborder:#e8e8e8;
+    --tbborderlight:#f5f5f5;
+    --thSelectedBg:aliceblue;
+    --green:rgb(18, 150, 25);
+
+}
+@font-face {font-family:'Fredericka the Great';font-style:normal;font-weight:400;font-display:fallback;src:local(''),url('./fredericka-the-great-v10-latin-regular.woff2') format('woff2');}
+@font-face {font-family:'Montserrat';font-style:normal;font-weight:400;font-display:fallback;src:local(''),url('./montserrat-v18-latin-regular.woff2') format('woff2');}
+/*general*/
+body{font-family:'Montserrat', sans-serif;box-sizing:border-box;margin:0 auto;color: var(--greyK);background-color: var(--backgroundCol);display:block;overflow:hidden;height:100vh;min-height:-webkit-fill-available;}

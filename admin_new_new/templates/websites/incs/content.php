@@ -1,0 +1,1 @@
+<textarea id="content" name="content" style="width:800px;" rows="50" style="width:75%;height:200px;" mce_editable="true"><?=$dataRes['content'];?></textarea>

@@ -1,0 +1,17 @@
+#Options +FollowSymLinks
+#Options +Indexes
+RewriteEngine on
+#RewriteBase /admin_new
+
+Order Allow,Deny
+Allow from all
+
+
+#new entries#
+
+RewriteRule ^([^/]*)/process.php /admin_new_new/process.php?folder=$1
+#RewriteRule ^resources/actions.js /admin_new_new/resources/actions.php
+RewriteCond %{REQUEST_URI} !^(process|process2) [NC]
+RewriteRule ^([^/]*)/([^/]*).php /admin_new_new/view.php?folder=$1&mode=$2 [QSA]
+RewriteRule ^([^/]*)/([^/]*)/([^/]*).php /admin_new_new/view.php?cmd2=$1&folder=$2&mode=$3 [QSA]
+#end new entries#

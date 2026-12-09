@@ -1,0 +1,6 @@
+/static/local-config.private.php
+*.sql
+*.log
+Thumbs.db
+/templates/gateways/globalpayments/gp_log.txt
+/templates/gateways/globalpayments/gp_response.txt

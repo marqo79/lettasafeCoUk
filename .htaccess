@@ -1,0 +1,53 @@
+Options +FollowSymLinks
+Options +Indexes
+RewriteEngine on
+Order Allow,Deny
+Allow from all
+
+
+
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule (.*) https://www.lettasafe.co.uk/$1  [R=301]  
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^s/([0-9]+)/([^/]+)/section\.php$ /section.php?sid=$1 [QSA,L]
+
+RewriteRule ^n/([0-9]*)/([^/]*)/news\.php$	/news.php?id=$1&type=one [QSA,L]
+
+
+RewriteRule ^([0-9]*)/([^/]*)/([^/]*)/product\.php$ /$2/$3/product.php [R=301,L]
+RewriteRule ^([^/]+)/([^/]+)/product.php$	/product\.php?pcode=$1&prname=$2 [QSA,L]
+##RewriteRule ^([^/]+)/([^/]+)/product.php$	/product.php?pcode=$1 [QSA,L]
+
+RewriteRule ^service/([0-9]*)/([^/]*)/service\.php$	/services.php?id=$1&type=services [QSA,L]
+
+RewriteRule ^([^/]*)/similar\.php$	/similar.php?code=$1 [QSA,L]
+
+
+#RewriteRule ^active_member_s2.php$	/kernel/active_member.php [QSA,L]
+RewriteRule ^login\.php$	/kernel/login.php [QSA,L]
+RewriteRule ^subscribe\.php$	/kernel/subscribe.php [QSA,L]
+RewriteRule ^update_member\.php$	/kernel/update_member.php [QSA,L]
+
+RewriteRule ^([^/]+)/([^/_]+)_([0-9]+)$ /artsection.php?sid=$3 [L,QSA]
+RewriteRule ^([^/]*)/([^/]*)/([^_]*)_([0-9]+)$  /artsection.php?sid=$4  [QSA,L]
+RewriteRule ([^/]+)/([^_]+)_([0-9]+)_([0-9]*)$  /article.php?aid=$3&sid=$4  [QSA,L]
+
+RewriteRule ^f/([^/]*)$	/files/files.php?name=$1 [QSA,L]
+
+#RewriteRule ^view_order.php$	/incs/virtual_file/view_order.php [QSA,L]
+
+RewriteRule ^([^/]*)/([^/]*)/images/lightbox-ico-loading\.gif$ /images/lightbox-ico-loading.gif [QSA,L]
+RewriteRule ^([^/]*)/([^/]*)/images/lightbox-btn-close\.gif$ /images/lightbox-btn-close.gif [QSA,L]
+RewriteRule ^([^/]*)/([^/]*)/images/lightbox-btn-prev\.gif$ /images/lightbox-btn-prev.gif [QSA,L]
+RewriteRule ^([^/]*)/([^/]*)/images/lightbox-btn-next\.gif$ /images/lightbox-btn-next.gif [QSA,L]
+
+RewriteRule ^shopimages/images/(.*)$ /shopimages/articlesContentEditor/$1 [QSA,L]
+
+
+RewriteCond %{REQUEST_URI} !^/sendData\.php$ [NC]
+RewriteCond %{SCRIPT_FILENAME} !-f [NC]
+RewriteRule ^([^/]+)$ /page.php?site=%{SCRIPT_FILENAME} [QSA,L]

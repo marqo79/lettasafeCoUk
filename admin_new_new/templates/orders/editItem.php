@@ -1,0 +1,9 @@
+<?php
+$orderEdit=true;
+if(isMe()){
+ include($document_root.$adminSetPath.$adminTemplateSetPath."orders/incs/editViewItemInputs.php");
+}
+else
+{
+ include($document_root.$adminSetPath.$adminTemplateSetPath."orders/incs/editViewItemInputs.php");
+}

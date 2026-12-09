@@ -1,0 +1,1 @@
+<?=uploadMultiImageForm($pathToShopimages.$fileUploadSetting["productsMisc"]["subfolders"]["normal"]["path"],$dataRes["productMisc"]["array"],"uploadonly","misc");?>
